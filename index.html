@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      padding: 0;margin: 0;
+    }
+    .nav{
+      height: 75px;
+      background-color: black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container{
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+      margin-top: 20px;
+    }
+    .bike,.auto,.car{
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 0 6px black;
+      padding: 10px;
+      border-radius: 9px;
+    }
+    button{
+      height: 30px;
+      background-color: black;
+      color: white;
+      font-weight: bold;
+      border: none;
+      margin-top: 9px;
+      border-radius: 7px;
+    }
+    input{
+      height: 25px;
+      border: 1px solid black;
+      padding: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="nav">
+    <img height="75px" src="https://paseosanrafael.com/wp-content/uploads/2021/05/uber-logo-5-1-1536x1536.png" alt="">
+  </div>
+
+  <div class="container">
+    <div class="bike">
+      <img height="230px" src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_368,w_552/v1569506424/assets/e6/a48dd5-85cd-4f89-937d-3d71924c0904/original/city-scoot-uber.jpg" alt="">
+      <input type="text" placeholder="Enter KM" id="bike">
+      <button onclick="bike()">Book</button>
+    </div>
+    <div class="auto">
+      <img height="230px" src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_368,w_552/v1648431773/assets/1d/db8c56-0204-4ce4-81ce-56a11a07fe98/original/Uber_Auto_558x372_pixels_Desktop.png" alt="">
+      <input type="text" placeholder="Enter KM" id="auto">
+      <button onclick="auto()">Book</button>
+    </div>
+    <div class="car">
+      <img height="230px" src="https://www.uber-assets.com/image/upload/f_auto,q_auto:eco,c_fill,h_638,w_851/v1707429809/assets/2a/9fe873-1f16-4c89-ba41-2712211380a9/original/UberBlack.png" alt="">
+      <input type="text" placeholder="Enter KM" id="car">
+      <button>Book</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
